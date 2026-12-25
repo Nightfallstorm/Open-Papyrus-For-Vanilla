@@ -13,15 +13,29 @@ namespace Math
 
 	inline std::vector<std::string_view> GetGameBoundFunctions()
 	{
-		constexpr std::array<std::string_view, 0> gameFunctions {};
+		constexpr std::array<std::string_view, 6> gameFunctions
+		{
+			"acos",
+			"asin",
+			"cos",
+			"pow",
+			"sin",
+			"tan"
+		};
 		return std::vector(std::begin(gameFunctions), std::end(gameFunctions));;
 	}
 
 	inline std::vector<std::string_view> GetUnboundFunctions()
 	{
-		constexpr std::array<std::string_view, 1> unboundFunctions
+		constexpr std::array<std::string_view, 7> unboundFunctions
 		{
-			"Floor"
+			"abs",
+			"atan",
+			"Ceiling",
+			"DegreesToRadians",
+			"Floor",
+			"RadiansToDegrees",
+			"sqrt"
 		};
 		return std::vector(std::begin(unboundFunctions), std::end(unboundFunctions));;
 	}

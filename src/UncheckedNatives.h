@@ -17,7 +17,7 @@ namespace Natives
 	//
 	// Sourced from a single Open Papyrus run that logs all native functions registered, filtered for vanilla functions only. SE 1.5.97
 	// If any non-SKSE vanilla natives are missing here, please PR the missing ones
-	inline constexpr std::array<NativeName, 656> UncheckedNatives{ {
+	inline constexpr std::array<NativeName, 644> UncheckedNatives{ {
 		{ "ActiveMagicEffect", "AddInventoryEventFilter" },
 		{ "ActiveMagicEffect", "Dispel" },
 		{ "ActiveMagicEffect", "GetBaseObject" },
@@ -456,18 +456,6 @@ namespace Natives
 		{ "LocationAlias", "ForceLocationTo" },
 		{ "LocationAlias", "GetLocation" },
 		{ "MagicEffect", "GetAssociatedSkill" },
-		{ "Math", "abs" },
-		{ "Math", "acos" },
-		{ "Math", "asin" },
-		{ "Math", "atan" },
-		{ "Math", "Ceiling" },
-		{ "Math", "cos" },
-		{ "Math", "DegreesToRadians" },
-		{ "Math", "pow" },
-		{ "Math", "RadiansToDegrees" },
-		{ "Math", "sin" },
-		{ "Math", "sqrt" },
-		{ "Math", "tan" },
 		{ "Message", "ResetHelpMessage" },
 		{ "Message", "Show" },
 		{ "Message", "ShowAsHelpMessage" },
